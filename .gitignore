@@ -1,0 +1,7 @@
+*.fsdb
+*.vcd
+*.log
+simv
+simv.daidir/
+csrc/
+*.vpd
